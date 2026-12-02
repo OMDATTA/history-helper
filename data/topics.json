@@ -1,0 +1,6 @@
+{
+  "Ancient": ["Indus Valley Civilisation", "Maurya Empire", "Gupta Empire", "Ashoka", "Ancient Egypt", "Mesopotamia", "Ancient Greece", "Alexander the Great", "Roman Republic", "Roman Empire", "Achaemenid Empire", "Han dynasty"],
+  "Medieval": ["Delhi Sultanate", "Chola Empire", "Vijayanagara Empire", "Byzantine Empire", "Crusades", "Mongol Empire", "Carolingian Empire", "Black Death", "Abbasid Caliphate", "Hundred Years' War", "Viking Age", "Tang dynasty"],
+  "Early Modern": ["Mughal Empire", "Maratha Empire", "Renaissance", "Reformation", "Age of Discovery", "Scientific Revolution", "Thirty Years' War", "French Revolution", "American Revolution", "Tokugawa shogunate", "East India Company", "Age of Enlightenment"],
+  "Modern": ["Indian independence movement", "British Raj", "Indian Rebellion of 1857", "Partition of India", "World War I", "World War II", "Cold War", "Russian Revolution", "Great Depression", "Meiji Restoration", "American Civil War", "Space Race"]
+}
