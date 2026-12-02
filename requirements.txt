@@ -1,0 +1,10 @@
+requests
+numpy
+scikit-learn
+joblib
+spacy
+torch
+transformers
+sentence-transformers
+streamlit
+pytest
